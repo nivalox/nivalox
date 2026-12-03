@@ -8,6 +8,7 @@ Developer building tools, compilers, and whatever else I get curious about.
 - **Bee**: a modern compiler for the `B` language, and a successor to it that isn't `C`
 - **Lithium.js**: web proxy framework (UV/Scramjet)
 - **CorkScrew**: First Rokori Android IDE & Executor
+- **TempleOS**: Fork of the Third Temple
 
 ## Languages & Technologies
 
